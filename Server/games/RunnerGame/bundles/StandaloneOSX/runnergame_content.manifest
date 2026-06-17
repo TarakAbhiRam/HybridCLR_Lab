@@ -1,0 +1,96 @@
+ManifestFileVersion: 0
+CRC: 1749505228
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 7d891db7d477b4f3f94b6d1bfb30bf9e
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 46702cca75b14ec8822c2d1e9427be80
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 7d891db7d477b4f3f94b6d1bfb30bf9e
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 20
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 54
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 74
+  Script: {instanceID: 0}
+- Class: 81
+  Script: {instanceID: 0}
+- Class: 91
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+- Class: 108
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4f231c4fb786f3946a6b90b886c48677, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 151a3bf0fd867474db4ef8277f89e7fe, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 162c681bd90b54a32bb413e78ddb0514, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 47df9203c604844528229f8b7cee328d, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 5d5a8bc9a38074e6eb77f19e1ecac085, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7eea00457caa94b6eae0e2d895127628, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3f4d0c212959844ea87c4bc2ed415978, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 777a1882330be448bb144dfe25bfb09d, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 128
+  Script: {instanceID: 0}
+- Class: 134
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+- Class: 222
+  Script: {instanceID: 0}
+- Class: 223
+  Script: {instanceID: 0}
+- Class: 224
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers:
+- AssemblyName: UnityEngine.CoreModule
+  ClassName: UnityEngine.Events.PersistentCallGroup
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.FontData
+- AssemblyName: UnityEngine.UI
+  ClassName: UnityEngine.UI.MaskableGraphic/CullStateChangedEvent
+Assets:
+- Assets/scripts/Games/RunnerGame/RunnerGameRoot.prefab
+Dependencies: []

@@ -1,0 +1,7 @@
+ManifestFileVersion: 0
+CRC: 2130004909
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: runnergame_content
+      Dependencies: {}

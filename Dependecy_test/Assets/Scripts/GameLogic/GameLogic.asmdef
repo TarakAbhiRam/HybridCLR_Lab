@@ -1,0 +1,20 @@
+{
+    "name": "GameLogic",
+    "rootNamespace": "",
+    "references": [
+        "SharedLib",
+        "Main"
+    ],
+    "includePlatforms": [
+        "Editor",
+        "macOSStandalone"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,21 @@
+{
+    "name": "gravityflip",
+    "rootNamespace": "GravityFlip",
+    "references": [
+        "Main",
+        "Unity.ugui",
+        "GameCommons"
+    ],
+    "includePlatforms": [
+        "Editor",
+        "macOSStandalone"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

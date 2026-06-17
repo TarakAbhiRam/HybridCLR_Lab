@@ -1,0 +1,11 @@
+{
+    "currentVersion": "v2",
+    "changelog": "- Fixed restart crash\n- Improved AI logic",
+    "dlls": {
+        "HotUpdate": {
+            "version": "v2",
+            "url": "dlls/v2/HotUpdate_Demo.dll.bytes",
+            "hash": ""
+        }
+    }
+}

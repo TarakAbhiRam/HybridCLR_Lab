@@ -1,0 +1,7 @@
+ManifestFileVersion: 0
+CRC: 3549259236
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: ballbounce_content
+      Dependencies: {}

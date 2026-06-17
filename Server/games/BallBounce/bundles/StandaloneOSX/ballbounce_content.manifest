@@ -1,0 +1,36 @@
+ManifestFileVersion: 0
+CRC: 3388416623
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 333094fef473c2fb930c269edef47c6c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: a44cbec556d6f03d8e7aa7ecce1f01c0
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 333094fef473c2fb930c269edef47c6c
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 64
+  Script: {instanceID: 0}
+- Class: 135
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Scripts/Games/BallBounceRoot.prefab
+Dependencies: []

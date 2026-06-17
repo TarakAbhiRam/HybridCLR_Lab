@@ -1,0 +1,306 @@
+{
+  "manifest_version": "2",
+  "base_url": "http://localhost:8000/",
+  "version": "2.0",
+  "catalog": [],
+  "games": [
+    {
+      "id": "runnergame",
+      "name": "Runner Game",
+      "description": "Endless runner mini-game loaded on demand.",
+      "icon_color": "#FF6B35",
+      "version": "1.0.0",
+      "entry_class": "RunnerGame.RunnerGameGame",
+      "default_version": "v1",
+      "versions": [
+        {
+          "id": "v1",
+          "entry_class": "RunnerGame.RunnerGameGame",
+          "dlls": [
+            {
+              "id": "runnergame",
+              "assembly_name": "runnergame",
+              "url": "games/RunnerGame/runnergame.dll"
+            }
+          ]
+        }
+      ],
+      "root_prefab": "RunnerGameRoot",
+      "dlls": [
+        {
+          "id": "runnergame",
+          "assembly_name": "runnergame",
+          "url": "games/RunnerGame/runnergame.dll",
+          "load_once": true,
+          "is_shared": false,
+          "depends_on": ""
+        }
+      ],
+      "asset_bundles": [
+        {
+          "id": "runnergame_bundle",
+          "url": "games/RunnerGame/bundles/StandaloneOSX/runnergame_content",
+          "root_prefab": "RunnerGameRoot",
+          "version": "1.0.0"
+        }
+      ],
+      "metadata_dlls": [],
+      "component_bindings": [
+        {
+          "game_object": "Player",
+          "type": "RunnerGame.RunnerPlayerController",
+          "fields": [
+            {
+              "name": "forwardforce",
+              "value": "6000"
+            },
+            {
+              "name": "sidewaysforce",
+              "value": "70"
+            }
+          ]
+        },
+        {
+          "game_object": "Player",
+          "type": "RunnerGame.RunnerCollisionHandler"
+        },
+        {
+          "game_object": "GameManager",
+          "type": "RunnerGame.RunnerGameManager"
+        },
+        {
+          "game_object": "END",
+          "type": "RunnerGame.RunnerEndTrigger"
+        },
+        {
+          "game_object": "Main Camera",
+          "type": "RunnerGame.RunnerCameraFollow",
+          "fields": [
+            {
+              "name": "offset",
+              "value": "0,2,-5"
+            }
+          ]
+        },
+        {
+          "game_object": "Text (Legacy)",
+          "type": "RunnerGame.RunnerScoreDisplay"
+        }
+      ],
+      "scene_config": {
+        "fog_enabled": true,
+        "fog_color": "0.6784314,0.7019608,0.74509805,1.0",
+        "fog_mode": "Linear",
+        "fog_start_distance": 0.0,
+        "fog_end_distance": 300.0,
+        "fog_density": 0.02
+      }
+    },
+    {
+      "id": "clicker",
+      "name": "Clicker",
+      "description": "Tap to grow your score and buy auto-click upgrades.",
+      "icon_color": "#F59E0B",
+      "version": "1.0.0",
+      "entry_class": "Clicker.ClickerV2Game",
+      "default_version": "v2",
+      "versions": [
+        {
+          "id": "v2",
+          "entry_class": "Clicker.ClickerV2Game",
+          "dlls": [
+            {
+              "id": "clicker",
+              "assembly_name": "clicker",
+              "url": "games/Clicker/clicker_v2.dll"
+            }
+          ],
+          "component_bindings": [
+            {
+              "game_object": "ClickerRoot",
+              "type": "Clicker.ClickerV2Controller",
+              "fields": []
+            }
+          ]
+        },
+        {
+          "id": "v1",
+          "entry_class": "Clicker.ClickerGame",
+          "dlls": [
+            {
+              "id": "clicker",
+              "assembly_name": "clicker",
+              "url": "games/Clicker/clicker.dll"
+            }
+          ]
+        }
+      ],
+      "root_prefab": "ClickerRoot",
+      "dlls": [
+        {
+          "id": "clicker",
+          "assembly_name": "clicker",
+          "url": "games/Clicker/clicker_v2.dll",
+          "load_once": true,
+          "is_shared": false,
+          "depends_on": ""
+        }
+      ],
+      "asset_bundles": [
+        {
+          "id": "clicker_assets",
+          "url": "games/Clicker/bundles/StandaloneOSX/clicker_content",
+          "root_prefab": "ClickerRoot",
+          "version": "1.0.0"
+        }
+      ],
+      "metadata_dlls": [],
+      "component_bindings": [
+        {
+          "game_object": "ClickerRoot",
+          "type": "Clicker.ClickerV2Controller",
+          "fields": []
+        }
+      ]
+    },
+    {
+      "id": "gravityflip",
+      "name": "Gravity Flip",
+      "description": "WASD flips gravity. Score = flips before the ball falls off.",
+      "icon_color": "#10B981",
+      "version": "1.0.0",
+      "entry_class": "GravityFlip.GravityFlipGame",
+      "default_version": "v1",
+      "versions": [
+        {
+          "id": "v1",
+          "entry_class": "GravityFlip.GravityFlipGame",
+          "dlls": [
+            {
+              "id": "gravityflip",
+              "assembly_name": "gravityflip",
+              "url": "games/GravityFlip/gravityflip.dll"
+            }
+          ]
+        }
+      ],
+      "root_prefab": "GravityFlipRoot",
+      "asset_bundle_required": false,
+      "dlls": [
+        {
+          "id": "game_commons",
+          "assembly_name": "GameCommons",
+          "url": "games/GameCommons/GameCommons.dll",
+          "load_once": true,
+          "is_shared": true,
+          "depends_on": ""
+        },
+        {
+          "id": "gravityflip",
+          "assembly_name": "gravityflip",
+          "url": "games/GravityFlip/gravityflip.dll",
+          "load_once": true,
+          "is_shared": false,
+          "depends_on": "GameCommons"
+        }
+      ],
+      "metadata_dlls": []
+    },
+    {
+      "id": "colorburst",
+      "name": "Color Burst",
+      "description": "Click to shoot coloured spheres into a dark room. Score = total spheres alive.",
+      "icon_color": "#A855F7",
+      "version": "1.0.0",
+      "entry_class": "ColorBurst.ColorBurstGame",
+      "default_version": "v1",
+      "versions": [
+        {
+          "id": "v1",
+          "entry_class": "ColorBurst.ColorBurstGame",
+          "dlls": [
+            {
+              "id": "colorburst",
+              "assembly_name": "colorburst",
+              "url": "games/ColorBurst/colorburst.dll"
+            }
+          ]
+        }
+      ],
+      "root_prefab": "ColorBurstRoot",
+      "asset_bundle_required": false,
+      "dlls": [
+        {
+          "id": "game_commons",
+          "assembly_name": "GameCommons",
+          "url": "games/GameCommons/GameCommons.dll",
+          "load_once": true,
+          "is_shared": true,
+          "depends_on": ""
+        },
+        {
+          "id": "colorburst",
+          "assembly_name": "colorburst",
+          "url": "games/ColorBurst/colorburst.dll",
+          "load_once": true,
+          "is_shared": false,
+          "depends_on": "GameCommons"
+        }
+      ],
+      "metadata_dlls": []
+    },
+    {
+      "id": "ballbounce",
+      "name": "Ball Bounce",
+      "description": "Arcade bounce prototype loaded dynamically.",
+      "icon_color": "#3BA6FF",
+      "version": "1.0.0",
+      "entry_class": "BallBounce.BallBounceV2Game",
+      "default_version": "v2",
+      "versions": [
+        {
+          "id": "v2",
+          "entry_class": "BallBounce.BallBounceV2Game",
+          "dlls": [
+            {
+              "id": "ballbounce",
+              "assembly_name": "ballbounce",
+              "url": "games/BallBounce/ballbounce_v2.dll"
+            }
+          ]
+        },
+        {
+          "id": "v1",
+          "entry_class": "BallBounce.BallBounceGame",
+          "dlls": [
+            {
+              "id": "ballbounce",
+              "assembly_name": "ballbounce",
+              "url": "games/BallBounce/ballbounce_v1.dll"
+            }
+          ]
+        }
+      ],
+      "root_prefab": "BallBounceRoot",
+      "dlls": [
+        {
+          "id": "ballbounce",
+          "assembly_name": "ballbounce",
+          "url": "games/BallBounce/ballbounce_v2.dll",
+          "load_once": true,
+          "is_shared": false,
+          "depends_on": ""
+        }
+      ],
+      "asset_bundles": [
+        {
+          "id": "ballbounce_assets",
+          "url": "games/BallBounce/bundles/StandaloneOSX/ballbounce_content",
+          "root_prefab": "BallBounceRoot",
+          "version": "1.0.0"
+        }
+      ],
+      "metadata_dlls": []
+    }
+  ]
+}

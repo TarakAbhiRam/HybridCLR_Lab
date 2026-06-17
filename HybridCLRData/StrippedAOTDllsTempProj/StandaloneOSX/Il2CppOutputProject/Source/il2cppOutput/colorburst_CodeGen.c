@@ -1,0 +1,122 @@
+﻿#include "pch-c.h"
+#ifndef _MSC_VER
+# include <alloca.h>
+#else
+# include <malloc.h>
+#endif
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m62F75CD6E3EF59DA2559D469FE0400ECA65212ED (void);
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m28D436BFF2B1E87934B0D2E85A13CF3DF8844C54 (void);
+extern void ColorBurstContract_get_GameId_m8410497160FB59C50F051331CCE8E6B897A9CD63 (void);
+extern void ColorBurstContract_get_EntryClass_m58E2AADFC92B06EF0414DC58DBF163D46EC8A15D (void);
+extern void ColorBurstContract_get_RootPrefabName_m3125BF4B5AE20420E1D0FA2F32216F14D757959B (void);
+extern void ColorBurstContract__ctor_m7F72E0C1DF44677E274E2F0503EB4CE418574E19 (void);
+extern void ColorBurstController_Awake_m76ECAAC4965842575C33EC43CD026D5B5B0A17BB (void);
+extern void ColorBurstController_SetRunning_mF0DFB0D589DFF4FA50A3E85AC37BA280287C9A42 (void);
+extern void ColorBurstController_Tick_mE102BD6EF53DA5CE546C0820055A6BC312836469 (void);
+extern void ColorBurstController_HandleClick_m35FDAE400881BD65C904C986E0C0085F5DEA9789 (void);
+extern void ColorBurstController_SpawnSphere_mC272EA50D1B2B606F25AD1A3D811F909669A11BC (void);
+extern void ColorBurstController_BuildRoom_m8E2F620CA0D1FB1EFB593328D23863B00A459CC9 (void);
+extern void ColorBurstController_CreateWall_mA04E43C4C5935A265175BF52E1CD2044B218AA6F (void);
+extern void ColorBurstController_BuildCamera_m50D8A5B41DB69659CD584A2AF642E57B981159D3 (void);
+extern void ColorBurstController_BuildHUD_mDE9460F690495B91F41F2C58F98CED853478E3A1 (void);
+extern void ColorBurstController_MakeLabel_m97BEDF487C2C8B2462732A295EA85D5C3E23F49D (void);
+extern void ColorBurstController__ctor_mA512110E7222244AB90B4CFCA94A10CA9E1FE15C (void);
+extern void ColorBurstController__cctor_m8162D51C2C0AE5817AE96BA54C46AAE4446F9AB6 (void);
+extern void ColorBurstGame_GetGameName_m12FE6DC8DF27D340C7E57833A59CFD3487C6D476 (void);
+extern void ColorBurstGame_Initialize_m06F52607B945DB43FFC53DFBBFF4E97600B81250 (void);
+extern void ColorBurstGame_StartGame_mD52AD5C299C68BF761A4D27D2817CD332102E550 (void);
+extern void ColorBurstGame_UpdateGame_m052B33092E997A58E1DB4E8A918A3F8D75EDCF2A (void);
+extern void ColorBurstGame_EndGame_m21F718F7ED96BAE043EB68CC900475B7BB529741 (void);
+extern void ColorBurstGame_IsGameActive_m14D1D2AC6F4FB97FC3BBC8AFD7039E6CDD6CA9D7 (void);
+extern void ColorBurstGame__ctor_m7C9AF31184AFC6AC17395322B5B16B3D2A5B6011 (void);
+extern void ColorBurstPrefabResolver_ResolveRootPrefab_m40E0526E96B0BAE92C40B2961D39C4DAEA08CC71 (void);
+extern void ColorBurstPrefabResolver__ctor_m68E4D4821C1B10C36690341DFBD35A8AE9B06B3B (void);
+static Il2CppMethodPointer s_methodPointers[27] = 
+{
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_m62F75CD6E3EF59DA2559D469FE0400ECA65212ED,
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m28D436BFF2B1E87934B0D2E85A13CF3DF8844C54,
+	ColorBurstContract_get_GameId_m8410497160FB59C50F051331CCE8E6B897A9CD63,
+	ColorBurstContract_get_EntryClass_m58E2AADFC92B06EF0414DC58DBF163D46EC8A15D,
+	ColorBurstContract_get_RootPrefabName_m3125BF4B5AE20420E1D0FA2F32216F14D757959B,
+	ColorBurstContract__ctor_m7F72E0C1DF44677E274E2F0503EB4CE418574E19,
+	ColorBurstController_Awake_m76ECAAC4965842575C33EC43CD026D5B5B0A17BB,
+	ColorBurstController_SetRunning_mF0DFB0D589DFF4FA50A3E85AC37BA280287C9A42,
+	ColorBurstController_Tick_mE102BD6EF53DA5CE546C0820055A6BC312836469,
+	ColorBurstController_HandleClick_m35FDAE400881BD65C904C986E0C0085F5DEA9789,
+	ColorBurstController_SpawnSphere_mC272EA50D1B2B606F25AD1A3D811F909669A11BC,
+	ColorBurstController_BuildRoom_m8E2F620CA0D1FB1EFB593328D23863B00A459CC9,
+	ColorBurstController_CreateWall_mA04E43C4C5935A265175BF52E1CD2044B218AA6F,
+	ColorBurstController_BuildCamera_m50D8A5B41DB69659CD584A2AF642E57B981159D3,
+	ColorBurstController_BuildHUD_mDE9460F690495B91F41F2C58F98CED853478E3A1,
+	ColorBurstController_MakeLabel_m97BEDF487C2C8B2462732A295EA85D5C3E23F49D,
+	ColorBurstController__ctor_mA512110E7222244AB90B4CFCA94A10CA9E1FE15C,
+	ColorBurstController__cctor_m8162D51C2C0AE5817AE96BA54C46AAE4446F9AB6,
+	ColorBurstGame_GetGameName_m12FE6DC8DF27D340C7E57833A59CFD3487C6D476,
+	ColorBurstGame_Initialize_m06F52607B945DB43FFC53DFBBFF4E97600B81250,
+	ColorBurstGame_StartGame_mD52AD5C299C68BF761A4D27D2817CD332102E550,
+	ColorBurstGame_UpdateGame_m052B33092E997A58E1DB4E8A918A3F8D75EDCF2A,
+	ColorBurstGame_EndGame_m21F718F7ED96BAE043EB68CC900475B7BB529741,
+	ColorBurstGame_IsGameActive_m14D1D2AC6F4FB97FC3BBC8AFD7039E6CDD6CA9D7,
+	ColorBurstGame__ctor_m7C9AF31184AFC6AC17395322B5B16B3D2A5B6011,
+	ColorBurstPrefabResolver_ResolveRootPrefab_m40E0526E96B0BAE92C40B2961D39C4DAEA08CC71,
+	ColorBurstPrefabResolver__ctor_m68E4D4821C1B10C36690341DFBD35A8AE9B06B3B,
+};
+static const int32_t s_InvokerIndices[27] = 
+{
+	7262,
+	4796,
+	4692,
+	4692,
+	4692,
+	4796,
+	4796,
+	3791,
+	4796,
+	4796,
+	4796,
+	4796,
+	771,
+	4796,
+	4796,
+	4929,
+	4796,
+	7252,
+	4692,
+	4796,
+	4796,
+	4796,
+	4796,
+	4607,
+	4796,
+	1618,
+	4796,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_colorburst_CodeGenModule;
+const Il2CppCodeGenModule g_colorburst_CodeGenModule = 
+{
+	"colorburst.dll",
+	27,
+	s_methodPointers,
+	0,
+	NULL,
+	s_InvokerIndices,
+	0,
+	NULL,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};

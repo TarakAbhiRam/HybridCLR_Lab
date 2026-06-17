@@ -1,0 +1,134 @@
+﻿#include "pch-c.h"
+#ifndef _MSC_VER
+# include <alloca.h>
+#else
+# include <malloc.h>
+#endif
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBE30FFAA71EED48F151622E8B739A7940F9F7832 (void);
+extern void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m2179DBD84FC542FBDD689DCF7178D3B4116F515F (void);
+extern void GravityFlipContract_get_GameId_m979012094B57048069D948DF0412307DE48949E6 (void);
+extern void GravityFlipContract_get_EntryClass_m9BAE3D9DCAFA061E2E511CA177B93DF81E87C330 (void);
+extern void GravityFlipContract_get_RootPrefabName_m47FE665186DB5F773DA5A103759EFEA305E67747 (void);
+extern void GravityFlipContract__ctor_mAC400CB81CDE5EC8B02757D79BC823BD2AC002BA (void);
+extern void GravityFlipController_Awake_m8A9449A49FD9E8F101AED72BD3A7F3CDDCBBD816 (void);
+extern void GravityFlipController_SetRunning_m59924AE8476472B34985C9DB55786CC8649D1F50 (void);
+extern void GravityFlipController_Tick_m114FBA2C822741CE4F4823CD4EB141DC0DDBB660 (void);
+extern void GravityFlipController_HandleInput_m56533586F32ABACE0A7693A64448D058701C9E83 (void);
+extern void GravityFlipController_OnBallHitWall_m7DC358C917394E42F33046A9BDCFCF72FD96043E (void);
+extern void GravityFlipController_RefreshScore_m7911472C40221353869B5868FB662ED30B3B4BFB (void);
+extern void GravityFlipController_BuildBall_mD0B927045A11B1B642C8F6754693B7BBF56C2FDB (void);
+extern void GravityFlipController_ResetBall_m9C97519CD1913477EDC14AE130BF6A413907E9B5 (void);
+extern void GravityFlipController_BuildArena_m9BC197E5CB377BF36A315F95C8770DA80F293757 (void);
+extern void GravityFlipController_CreateSlab_m774A4073D7408A97B23CA21DC05AA74AA48001F6 (void);
+extern void GravityFlipController_BuildUI_mE2D37290EFD5022CC1FAB680DEF623971D546D31 (void);
+extern void GravityFlipController_MakeText_m8F9F209091C6DCD432E7B622BFB34F02A3127A31 (void);
+extern void GravityFlipController_UpdateDirectionLabel_m0BE5C1BCFFBBBFF2F8F9F264A0E289F8532F443B (void);
+extern void GravityFlipController__ctor_m216944C4D38802127C0674708EB9AFA76627A849 (void);
+extern void BallCollisionProxy_OnCollisionEnter_mD164D830CB1D5490021B0ED740556F38DA21B8F5 (void);
+extern void BallCollisionProxy__ctor_m5261AB35AED7BCB97C4FF79B546A53A8B972446A (void);
+extern void GravityFlipGame_GetGameName_m4E0A174F63371D4B2192BF999718CE2174B0261F (void);
+extern void GravityFlipGame_Initialize_m2B2BF68EA617264CDE1457FD61B2AE8F47C59552 (void);
+extern void GravityFlipGame_StartGame_m7319A62FBE6D100B0B21571AA26E7A8075011257 (void);
+extern void GravityFlipGame_UpdateGame_m9C4377439BA24DAF7C842585AC21B6A90F0E1CE3 (void);
+extern void GravityFlipGame_EndGame_m694C649F68D53FBE1C05A462DE15EC0A80353560 (void);
+extern void GravityFlipGame_IsGameActive_m715879B71904B32030CB48882A8853FDD8190A55 (void);
+extern void GravityFlipGame__ctor_mD1D08B3E67DB1D993BFA63CEDA74A2B0E5A10415 (void);
+extern void GravityFlipPrefabResolver_ResolveRootPrefab_m3CFEAE93A308A51732E262C82C77C4C2FE743EB5 (void);
+extern void GravityFlipPrefabResolver__ctor_mBDF33F98665130EFFA13839DAF2F95F10B66D436 (void);
+static Il2CppMethodPointer s_methodPointers[31] = 
+{
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBE30FFAA71EED48F151622E8B739A7940F9F7832,
+	UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_m2179DBD84FC542FBDD689DCF7178D3B4116F515F,
+	GravityFlipContract_get_GameId_m979012094B57048069D948DF0412307DE48949E6,
+	GravityFlipContract_get_EntryClass_m9BAE3D9DCAFA061E2E511CA177B93DF81E87C330,
+	GravityFlipContract_get_RootPrefabName_m47FE665186DB5F773DA5A103759EFEA305E67747,
+	GravityFlipContract__ctor_mAC400CB81CDE5EC8B02757D79BC823BD2AC002BA,
+	GravityFlipController_Awake_m8A9449A49FD9E8F101AED72BD3A7F3CDDCBBD816,
+	GravityFlipController_SetRunning_m59924AE8476472B34985C9DB55786CC8649D1F50,
+	GravityFlipController_Tick_m114FBA2C822741CE4F4823CD4EB141DC0DDBB660,
+	GravityFlipController_HandleInput_m56533586F32ABACE0A7693A64448D058701C9E83,
+	GravityFlipController_OnBallHitWall_m7DC358C917394E42F33046A9BDCFCF72FD96043E,
+	GravityFlipController_RefreshScore_m7911472C40221353869B5868FB662ED30B3B4BFB,
+	GravityFlipController_BuildBall_mD0B927045A11B1B642C8F6754693B7BBF56C2FDB,
+	GravityFlipController_ResetBall_m9C97519CD1913477EDC14AE130BF6A413907E9B5,
+	GravityFlipController_BuildArena_m9BC197E5CB377BF36A315F95C8770DA80F293757,
+	GravityFlipController_CreateSlab_m774A4073D7408A97B23CA21DC05AA74AA48001F6,
+	GravityFlipController_BuildUI_mE2D37290EFD5022CC1FAB680DEF623971D546D31,
+	GravityFlipController_MakeText_m8F9F209091C6DCD432E7B622BFB34F02A3127A31,
+	GravityFlipController_UpdateDirectionLabel_m0BE5C1BCFFBBBFF2F8F9F264A0E289F8532F443B,
+	GravityFlipController__ctor_m216944C4D38802127C0674708EB9AFA76627A849,
+	BallCollisionProxy_OnCollisionEnter_mD164D830CB1D5490021B0ED740556F38DA21B8F5,
+	BallCollisionProxy__ctor_m5261AB35AED7BCB97C4FF79B546A53A8B972446A,
+	GravityFlipGame_GetGameName_m4E0A174F63371D4B2192BF999718CE2174B0261F,
+	GravityFlipGame_Initialize_m2B2BF68EA617264CDE1457FD61B2AE8F47C59552,
+	GravityFlipGame_StartGame_m7319A62FBE6D100B0B21571AA26E7A8075011257,
+	GravityFlipGame_UpdateGame_m9C4377439BA24DAF7C842585AC21B6A90F0E1CE3,
+	GravityFlipGame_EndGame_m694C649F68D53FBE1C05A462DE15EC0A80353560,
+	GravityFlipGame_IsGameActive_m715879B71904B32030CB48882A8853FDD8190A55,
+	GravityFlipGame__ctor_mD1D08B3E67DB1D993BFA63CEDA74A2B0E5A10415,
+	GravityFlipPrefabResolver_ResolveRootPrefab_m3CFEAE93A308A51732E262C82C77C4C2FE743EB5,
+	GravityFlipPrefabResolver__ctor_mBDF33F98665130EFFA13839DAF2F95F10B66D436,
+};
+static const int32_t s_InvokerIndices[31] = 
+{
+	7263,
+	4796,
+	4692,
+	4692,
+	4692,
+	4796,
+	4796,
+	3791,
+	4796,
+	4796,
+	4796,
+	4796,
+	4796,
+	4796,
+	4796,
+	771,
+	4796,
+	4929,
+	4796,
+	4796,
+	3876,
+	4796,
+	4692,
+	4796,
+	4796,
+	4796,
+	4796,
+	4607,
+	4796,
+	1618,
+	4796,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_gravityflip_CodeGenModule;
+const Il2CppCodeGenModule g_gravityflip_CodeGenModule = 
+{
+	"gravityflip.dll",
+	31,
+	s_methodPointers,
+	0,
+	NULL,
+	s_InvokerIndices,
+	0,
+	NULL,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};

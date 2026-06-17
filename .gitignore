@@ -1,0 +1,61 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+UserSettings/
+
+# IDE / generated project files
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.unityproj
+*.pidb
+*.suo
+*.user
+*.userprefs
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Unity build backup/debug folders
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# Crash dumps
+mono_crash.*.json
+
+# Addressables / bundles
+ServerData/
+StreamingAssets/aa/
+
+# Generated assetbundle output folders
+**/AssetBundles/
+**/AssetBundles/*.manifest
+**/hotupdate
+**/hotupdate.manifest
+
+# TextMesh Pro optional sample content
+**/Assets/TextMesh Pro/Documentation/
+**/Assets/TextMesh Pro/Examples & Extras/
+**/Assets/TextMesh Pro/Documentation.meta
+**/Assets/TextMesh Pro/Examples & Extras.meta
+
+# Third party assets (baked into build)
+Assets/BackgroundMountainFree/
+Assets/BackgroundMountainFree.meta
+Assets/Simple Toon/
+Assets/Simple Toon.meta
+Assets/ithappy/
+Assets/ithappy.meta
+Assets/Mandel_zoom_00_mandelbrot_set.png
+Assets/Mandel_zoom_00_mandelbrot_set.png.meta
+
+# HybridCLR source repo (cloned automatically, not needed)
+HybridCLRData/hybridclr_repo/
+HybridCLRData/il2cpp_plus_repo/
+
+# Keep demo dll bytes
+!*.dll.bytes

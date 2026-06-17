@@ -1,0 +1,28 @@
+{
+  "id": "runnergame",
+  "name": "Runner Game",
+  "description": "Endless runner mini-game loaded on demand.",
+  "icon_color": "#FF6B35",
+  "version": "1.0.0",
+  "entry_class": "RunnerGame.RunnerGameGame",
+  "root_prefab": "RunnerGameRoot",
+  "dlls": [
+    {
+      "id": "runnergame_dll",
+      "assembly_name": "runnergame",
+      "url": "/games/RunnerGame/runnergame.dll",
+      "load_once": true,
+      "is_shared": false,
+      "depends_on": ""
+    }
+  ],
+  "asset_bundles": [
+    {
+      "id": "runnergame_bundle",
+      "url": "/games/RunnerGame/bundles/StandaloneOSX/runnergame_content",
+      "root_prefab": "RunnerGameRoot",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata_dlls": []
+}

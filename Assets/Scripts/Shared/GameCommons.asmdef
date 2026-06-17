@@ -1,0 +1,20 @@
+{
+    "name": "GameCommons",
+    "rootNamespace": "GameCommons",
+    "references": [
+        "Main",
+        "Unity.ugui"
+    ],
+    "includePlatforms": [
+        "Editor",
+        "macOSStandalone"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
